@@ -28,8 +28,10 @@
 					</p>
 
 					<h3>What I collect</h3>
-					<p><strong>Account information.</strong> Your email address, a display name, and your
-						time zone. Your password is never stored; only a salted scrypt hash of it is.</p>
+					<p><strong>Your Telegram chat.</strong> You sign up by messaging the domestique bot on
+						Telegram. There is no password. domestique stores your Telegram chat identifier,
+						the first name on your Telegram profile, and your time zone. Your chat is your
+						account.</p>
 					<p><strong>Training data from intervals.icu.</strong> When you connect intervals.icu,
 						you authorize domestique to:</p>
 					<ul>
@@ -40,11 +42,11 @@
 					</ul>
 					<p>domestique also receives notifications from intervals.icu when something changes,
 						such as a new ride being uploaded, and stores them until the coach has processed them.</p>
-					<p><strong>Chat.</strong> If you link Telegram, domestique stores your Telegram chat
-						identifier and the messages exchanged between you and the coach, so it can keep
-						the context of your conversation.</p>
-					<p><strong>Technical data.</strong> A single cookie keeps you signed in on the website.
-						The server keeps operational logs (for example, errors and request records) to
+					<p><strong>Your conversation.</strong> domestique stores the messages exchanged between
+						you and the coach, so it can keep the context of your conversation.</p>
+					<p><strong>Technical data.</strong> When you connect intervals.icu, a short-lived cookie
+						(one hour at most) carries that connection from your browser to intervals.icu and back.
+						There is nothing to sign in to on the website. The server keeps operational logs (for example, errors and request records) to
 						keep the service running and secure. domestique uses no advertising, analytics,
 						or tracking cookies.</p>
 
@@ -80,14 +82,16 @@
 
 					<h3>How long I keep it</h3>
 					<p>I keep your data while your account is open. When you delete your account, your
-						profile, connections, training notifications, and messages are deleted with it.
+						profile, connections, training notifications, and messages are deleted with it,
+						and domestique's access to intervals.icu is revoked.
 						Copies in backups expire on the normal backup cycle.</p>
 
 					<h3>Your choices</h3>
 					<ul>
-						<li><strong>Disconnect intervals.icu</strong> at any time, from domestique or from your intervals.icu settings. domestique then loses access to your training data.</li>
-						<li><strong>Unlink Telegram</strong> by blocking or stopping the bot.</li>
-						<li><strong>Access, correct, export, or delete your data</strong> by emailing me at the address below. I will respond within 30 days.</li>
+						<li><strong>Disconnect intervals.icu</strong> at any time by sending <code>/disconnect</code> to the coach, or from your intervals.icu settings. domestique then loses access to your training data.</li>
+						<li><strong>Delete your account</strong> and everything in it by sending <code>/delete</code> to the coach. Deletion is immediate.</li>
+						<li><strong>Stop messages</strong> by blocking the bot. Your account stays until you delete it.</li>
+						<li><strong>Access, correct, or export your data</strong> by emailing me at the address below. I will respond within 30 days.</li>
 					</ul>
 					<p>Depending on where you live (for example, under the GDPR or California law), you may
 						have further rights, including to object to processing or to complain to a data
